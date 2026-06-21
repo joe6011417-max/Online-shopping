@@ -1,0 +1,29 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+header{
+    background-color:#143356 ;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 26px;
+    color: white;
+}
+ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+    li{
+        padding-left: 12px;
+        list-style: none;
+    }
+header a{
+    color: white;
+    text-decoration: none;
+}
+header a:hover{
+color: #E3B530;
+}
